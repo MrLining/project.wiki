@@ -4,8 +4,8 @@
 ##基础逻辑视图
 ![](http://a2.qpic.cn/psb?/V14EGSbs4eQiTA/4kPemFWbkzXdu3IbwGhvGfmzYVaYIKPykIrsSDsYCRM!/b/dP0AAAAAAAAA&bo=pgUAA6YFAAMDACU!&rf=viewer_4)
 
-##如何使用
-#Step1.消息类型配置
+#如何使用
+##Step1.消息类型配置
 
 
 ###配置文件：Framework\Libs\Util\Constant\Mq;
@@ -55,7 +55,7 @@ class Mq extends \Framework\Config\MqRouter{
 |Mq::MQ_TOPIC_GOODS_STATUS|goods_status_topic|商品状态业务|
 |Mq::MQ_TOPIC_GOODS_CACHE|goods_cache_topic|商品缓存业务|
 
-#Step2. 发送消息
+##Step2. 发送消息
 
 ###示例：
 
@@ -74,7 +74,7 @@ class Partner_join extends \Framework\Libs\Http\SubmitModule {
 ```
 
 
-#Step3. 订阅消息的消费程序开发   （Consumer 开发）
+##Step3. 订阅消息的消费程序开发   （Consumer 开发）
 
 #示例：
 ```php
