@@ -46,7 +46,7 @@ class Mq extends \Framework\Config\MqRouter{
 ###消费主题list
 
 |*标识常量*|*value*|*描述*|
-|-|
+|:-:|:-:|:-:|
 |Mq::MQ_TOPIC_PARTNER_CORE|partner_core_topic|商家核心业务|
 |Mq::MQ_TOPIC_PARTNER_OTHER|partner_other_topic|商家非核心业务|
 |Mq::MQ_TOPIC_GOODS_CORE|goods_core_topic|商品核心业务|
@@ -102,7 +102,6 @@ class SyncPartnerExtInfo extends \Framework\Libs\Mq\ConsumerBase{
 2. 文件目录：
     1. GOODS_TOPIC主题：goods:package/consumer/xxx
     2. PARTNER_TOPIC主题：partner:pacakge/consumer/xxx
-
 
 
 
